@@ -1,0 +1,7 @@
+ultralytics>=8.3.0
+lap>=0.5.12
+opencv-python>=4.9.0
+flask>=3.0.0
+pyyaml>=6.0
+pillow>=10.0.0
+numpy>=1.26.0

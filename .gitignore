@@ -1,0 +1,20 @@
+# Virtual environments & Python caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Runtime CCTV videos, alerts, and datasets
+uploads/
+alerts/
+datasets/
+
+# Auto-downloaded base YOLO weights (Ultralytics fetches yolo11n.pt automatically)
+yolo11n.pt
+
+# Office temp lock files & OS files
+~$*.docx
+~$*.pptx
+.DS_Store
+Thumbs.db
